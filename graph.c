@@ -77,8 +77,8 @@ void dijkstra(int graph[MAX_VERTICES][MAX_VERTICES], int n, int start, int end) 
     // Output results
     printf("\n%s Fastest Route Found!%s\n", GREEN, RESET);
     printf("%s-----------------------------%s\n", YELLOW, RESET);
-    printf("%sFrom: %s %s%s\n", BOLD, RESET, CYAN, cities[start], RESET);
-    printf("%sTo:   %s %s%s\n", BOLD, RESET, CYAN, cities[end], RESET);
+    printf("%sFrom: %s %s%s\n", BOLD, CYAN, cities[start], RESET);
+    printf("%sTo:   %s %s%s\n", BOLD, CYAN, cities[end], RESET);
     printf("%sShortest Distance: %s%s%d km%s\n", BOLD, RESET, GREEN, dist[end], RESET);
     
     printf("%sPath: %s%s", BOLD, RESET, cities[start]);
@@ -86,3 +86,4 @@ void dijkstra(int graph[MAX_VERTICES][MAX_VERTICES], int n, int start, int end) 
     printf("\n%s-----------------------------%s\n", YELLOW, RESET);
 
 }
+
