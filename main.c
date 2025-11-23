@@ -6,8 +6,8 @@ int main() {
     int n;
 
     printf("%s\n=============================================\n", BLUE);
-    printf("        CITY MAP NAVIGATION SYSTEM  \n", BOLD, RESET);
-    printf("=============================================\n%s", BLUE, RESET);
+    printf("%s      CITY MAP NAVIGATION SYSTEM  \n%s", BOLD, RESET);
+    printf("%s=============================================\n%s", BLUE, RESET);
 
     readGraphFromFile(graph, &n);
     displayGraph(graph, n);
@@ -52,3 +52,4 @@ int main() {
     return 0;
 
 }
+
