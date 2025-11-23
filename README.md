@@ -1,22 +1,22 @@
 
 
-# 🗺️ City Map Navigation System  
+# City Map Navigation System  
 
 A **C-based command-line application** that helps users find the shortest routes between cities using **Dijkstra's Algorithm**. The system reads map data from a file, visualizes the adjacency matrix, and provides an interactive menu for route planning with **color-coded terminal output**.  
 
 ---
 
-## 🚀 Features  
+## Features  
 
-- **🔎 Dijkstra’s Algorithm Engine** – Efficiently calculates the shortest path and distance between cities.  
-- **📂 File Handling** – Dynamically reads graph data (adjacency matrix) from `map.txt`.  
-- **🖥️ Interactive Menu** – Choose between finding a specific route or viewing all shortest paths.  
-- **🎨 Visual Enhancements** – ANSI escape codes for colored text (Red, Green, Yellow, Blue) improve readability.  
-- **⚙️ Modular Design** – Code is split into header (`graph.h`), source (`graph.c`), and driver (`main.c`) files for maintainability.  
+- **Dijkstra’s Algorithm Engine** – Efficiently calculates the shortest path and distance between cities.  
+- **File Handling** – Dynamically reads graph data (adjacency matrix) from `map.txt`.  
+- **Interactive Menu** – Choose between finding a specific route or viewing all shortest paths.  
+- **Visual Enhancements** – ANSI escape codes for colored text (Red, Green, Yellow, Blue) improve readability.  
+- **Modular Design** – Code is split into header (`graph.h`), source (`graph.c`), and driver (`main.c`) files for maintainability.  
 
 ---
 
-## 📂 Project Structure  
+## Project Structure  
 
 | File       | Description                                                                 |
 |------------|-----------------------------------------------------------------------------|
@@ -27,14 +27,14 @@ A **C-based command-line application** that helps users find the shortest routes
 
 ---
 
-## 🛠️ Prerequisites  
+## Prerequisites  
 
 - A **C Compiler** (GCC recommended).  
 - A **terminal or command prompt** with ANSI color support.  
 
 ---
 
-## ⚙️ Compilation & Execution  
+## Compilation & Execution  
 
 ### 1. Compile the code  
 Run the following command in your terminal inside the project directory:  
@@ -66,7 +66,7 @@ gcc main.c graph.c -o citymap
 
 ---
 
-## 🎨 Sample Output  
+## Sample Output  
 
 ```
 City Map Navigation System
@@ -77,11 +77,11 @@ Choose an option:
 3. Exit
 ```
 
-✨ With **color-coded paths** for better readability.  
+ With **color-coded paths** for better readability.  
 
 ---
 
-## 📌 Future Enhancements  
+## Future Enhancements  
 
 - Add **graph visualization** using ASCII art.  
 - Support for **weighted directed graphs**.  
@@ -89,13 +89,13 @@ Choose an option:
 
 ---
 
-## 🤝 Contributing  
+## Contributing  
 
 Contributions are welcome! Fork the repo, make your changes, and submit a pull request.  
 
 ---
 
-## 📜 License  
+## License  
 
 This project is licensed under the **MIT License** – feel free to use and modify.  
 
